@@ -2,6 +2,8 @@
 
 Building a robust and scalable load balancing system using Kubernetes is crucial to maintaining high availability and performance for modern web applications. This project focuses on creating an automated solution that intelligently distributes traffic, scales resources dynamically, and ensures system resilience through continuous health monitoring and failover strategies.
 
+![Architecture](/public/architecture.png)
+
 ## 🥠 Proposal
 
 ### 🤔 Problem Statement and Significance
