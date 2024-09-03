@@ -41,6 +41,7 @@ This project aims to develop an automated load balancing system using Kubernetes
 - ☸️ **[Kubernetes](https://kubernetes.io/)**: Core platform for orchestrating containerized applications and managing clusters.
 - 📦 **[Helm](https://helm.sh/)**: Kubernetes package manager for defining, installing, and upgrading complex applications.
 - 🚀 **[GitHub Actions](https://github.com/actions)**: CI/CD pipelines to automate the build, test, and deployment processes.
+- 🔐 [Vault](https://www.vaultproject.io/) - Secrets Management
 - 🐙 **[ArgoCD](https://argoproj.github.io/argo-cd/)**: GitOps continuous delivery tool for Kubernetes, enabling automated and version-controlled deployments.
 - 🚦 **[Traefik](https://traefik.io/)**: Ingress controller to manage routing of external traffic to Kubernetes services.
 - 📊 **[Prometheus](https://prometheus.io/)**: Monitoring and alerting toolkit designed for reliability and scalability.
