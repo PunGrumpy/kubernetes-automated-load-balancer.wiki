@@ -21,7 +21,6 @@ Welcome to the Kubernetes Automated Load Balancer project! This project aims to 
 - 🚦 Traefik - Ingress Controller
 - 📊 Prometheus - Monitoring
 - 📈 Grafana - Visualization
-- 📉 Loki - Log Aggregation
 - 🏗️ OpenTofu/Terraform - Infrastructure as Code
 
 ## 📚 Documentation
