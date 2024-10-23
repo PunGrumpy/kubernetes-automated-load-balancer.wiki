@@ -1,91 +1,125 @@
-# 🚀 Kubernetes Automated Load Balancer Deployment
+# 📦 Deployment
 
-## ⛪ Project Structure
+## 🚀 Deployment Process
 
-Helm structure is as follows:
+### 1️⃣ Infrastructure Setup
 
-```sh
-.
-helm/
-├── Chart.yaml
-├── values.yaml
-├── templates/
-│   ├── _helpers.tpl
-│   ├── deployment.yaml
-│   ├── service.yaml
-│   ├── ingressroute.yaml
-│   ├── hpa.yaml
-│   ├── configmap.yaml
-│   ├── NOTES.txt
-│   └── serviceaccount.yaml
-└── .helmignore
+```bash
+# Initialize Terraform
+tofu init
+
+# Deploy infrastructure
+tofu apply
 ```
 
-## 💪 Components
+### 2️⃣ Core Components
 
-### 1. Deployment ([`deployment.yaml`](helm/templates/deployment.yaml))
+```bash
+# Install ArgoCD
+kubectl create namespace argocd
+kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 
-- Configure Pods and Containers
-- Use Rolling Update strategy
-- Determine Readiness and Liveness probes
-
-### 2. Service ([`service.yaml`](helm/templates/service.yaml))
-
-- Configure ClusterIP service for access within the cluster
-
-### 3. IngressRoute ([`ingressroute.yaml`](helm/templates/ingressroute.yaml))
-
-- Use Traefik IngressRoute CRD for traffic management
-
-### 4. Horizontal Pod Autoscaler ([`hpa.yaml`](helm/templates/hpa.yaml))
-
-- Automatically scale the number of Pods based on CPU utilization
-
-## 📃 Usage
-
-1. Edit `values.yaml` to configure the deployment
-2. Install the Helm chart:
-
-```sh
-helm install kalb ./helm
+# Configure Helm repositories
+helm repo add traefik https://helm.traefik.io/traefik
+helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+helm repo update
 ```
 
-3. Upgrade the Helm chart:
+### 3️⃣ Application Deployment
 
-```sh
-helm upgrade kalb ./helm
+```bash
+# Deploy Traefik
+helm install traefik traefik/traefik -f helm/values.yaml
+
+# Deploy monitoring stack
+helm install prometheus prometheus-community/kube-prometheus-stack
 ```
 
-## 🧪 Testing
+## 📊 Monitoring Setup
 
-1. Test the **Rolling Update** strategy:
+### Prometheus Configuration
 
-- Change the image tag in `values.yaml`
-- Upgrade the Helm chart
-- Check the Pods status `kubectl get pods -w`
+```yaml
+prometheus:
+  alertmanager:
+    enabled: true
+  server:
+    retention: 15d
+```
 
-2. Test the **Autoscaling** feature:
+### Grafana Setup
 
-- Create a load test tool (e.g. [`hey`](https://github.com/rakyll/hey), [`ab`](https://httpd.apache.org/docs/2.4/programs/ab.html), [`vegeta`](https://github.com/tsenart/vegeta))
-- Check the HPA status `kubectl get hpa -w`
+```yaml
+grafana:
+  persistence:
+    enabled: true
+  dashboards:
+    default: true
+```
 
-3. Test the **IngressRoute**:
+## 🔒 Security Configuration
 
-- Access the application using the IngressRoute URL
+### SSL/TLS Setup
 
-## 💻 Monitoring
+```yaml
+traefik:
+  ssl:
+    enabled: true
+    certResolver: cloudflare
+```
 
-- Use Prometheus for store metrics
-- Use Grafana for visualize metrics
-- Create dashboards for monitoring
+### Network Policies
 
-## 📚 References
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny
+spec:
+  podSelector: {}
+  policyTypes:
+    - Ingress
+    - Egress
+```
 
-- [Helm Documentation](https://helm.sh/docs/)
-- [Horizontal Pod Autoscaler](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)
-- [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
-- [Kubernetes Service](https://kubernetes.io/docs/concepts/services-networking/service/)
-- [Kubernetes Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
-- [Traefik IngressRoute](https://doc.traefik.io/traefik/routing/providers/kubernetes-crd/)
-- [Grafana Dashboards](https://grafana.com/grafana/dashboards)
-- [Prometheus Metrics](https://prometheus.io/docs/prometheus/latest/querying/basics/)
+## 🔄 Updates and Rollbacks
+
+### Update Process
+
+1. Update configuration in Git
+2. ArgoCD detects changes
+3. Automatic deployment
+4. Verify health status
+
+### Rollback Procedure
+
+```bash
+# View history
+kubectl rollout history deployment/app-name
+
+# Rollback to previous version
+kubectl rollout undo deployment/app-name
+```
+
+## 🔍 Validation Steps
+
+### Infrastructure Check
+
+```bash
+kubectl get nodes
+kubectl get pods -A
+```
+
+### Service Check
+
+```bash
+kubectl get svc
+kubectl get ingressroute
+```
+
+### Monitoring Check
+
+```bash
+kubectl -n monitoring get pods
+kubectl -n monitoring get svc
+```
