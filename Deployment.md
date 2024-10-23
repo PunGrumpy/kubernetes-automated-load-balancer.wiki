@@ -2,7 +2,7 @@
 
 ## 🚀 Deployment Process
 
-### 1️⃣ Infrastructure Setup
+You can deploy the infrastructure using the following steps:
 
 ```bash
 # Initialize Terraform
@@ -12,50 +12,17 @@ tofu init
 tofu apply
 ```
 
-### 2️⃣ Core Components
-
-```bash
-# Install ArgoCD
-kubectl create namespace argocd
-kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
-
-# Configure Helm repositories
-helm repo add traefik https://helm.traefik.io/traefik
-helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
-helm repo update
-```
-
-### 3️⃣ Application Deployment
-
-```bash
-# Deploy Traefik
-helm install traefik traefik/traefik -f helm/values.yaml
-
-# Deploy monitoring stack
-helm install prometheus prometheus-community/kube-prometheus-stack
-```
-
 ## 📊 Monitoring Setup
 
 ### Prometheus Configuration
 
-```yaml
-prometheus:
-  alertmanager:
-    enabled: true
-  server:
-    retention: 15d
-```
+> [!NOTE]
+> Prometheus is configured.
 
 ### Grafana Setup
 
-```yaml
-grafana:
-  persistence:
-    enabled: true
-  dashboards:
-    default: true
-```
+> [!NOTE]
+> Grafana is configured.
 
 ## 🔄 Updates and Rollbacks
 
@@ -70,10 +37,10 @@ grafana:
 
 ```bash
 # View history
-kubectl rollout history deployment/app-name
+kubectl rollout history -n <namespace> deployment/<deployment-name>
 
 # Rollback to previous version
-kubectl rollout undo deployment/app-name
+kubectl rollout undo -n <namespace> deployment/<deployment-name>
 ```
 
 ## 🔍 Validation Steps
@@ -88,8 +55,8 @@ kubectl get pods -A
 ### Service Check
 
 ```bash
-kubectl get svc
-kubectl get ingressroute
+kubectl get svc -A
+kubectl get ingressroute -A
 ```
 
 ### Monitoring Check
