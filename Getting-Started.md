@@ -18,7 +18,7 @@
 
 ### 💻 System Requirements
 
-- 🔲 CPU: 4 cores minimum
+- 🔲 CPU: 2 cores minimum
 - 💾 RAM: 8GB minimum
 - 💿 Storage: 50GB minimum
 - 🐧 Ubuntu 20.04 or later
@@ -28,7 +28,7 @@
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/k8s-auto-loadbalancer.git
+git clone https://github.com/PunGrumpy/kubernetes-auto-loadbalancer.git
 cd k8s-auto-loadbalancer
 ```
 
