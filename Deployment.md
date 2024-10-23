@@ -57,31 +57,6 @@ grafana:
     default: true
 ```
 
-## 🔒 Security Configuration
-
-### SSL/TLS Setup
-
-```yaml
-traefik:
-  ssl:
-    enabled: true
-    certResolver: cloudflare
-```
-
-### Network Policies
-
-```yaml
-apiVersion: networking.k8s.io/v1
-kind: NetworkPolicy
-metadata:
-  name: default-deny
-spec:
-  podSelector: {}
-  policyTypes:
-    - Ingress
-    - Egress
-```
-
 ## 🔄 Updates and Rollbacks
 
 ### Update Process
