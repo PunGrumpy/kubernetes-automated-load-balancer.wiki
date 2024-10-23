@@ -1,5 +1,3 @@
-# 📚 Navigation
-
 ## 🏁 Getting Started
 
 - [🏠 Home](./Home)
