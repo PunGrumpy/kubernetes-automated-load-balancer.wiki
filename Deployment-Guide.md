@@ -1,17 +1,5 @@
 # 📦 Deployment
 
-## 🚀 Deployment Process
-
-You can deploy the infrastructure using the following steps:
-
-```bash
-# Initialize Terraform
-tofu init
-
-# Deploy infrastructure
-tofu apply
-```
-
 ## 📊 Monitoring Setup
 
 ### Prometheus Configuration

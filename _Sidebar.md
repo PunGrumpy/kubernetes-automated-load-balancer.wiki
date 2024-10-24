@@ -1,15 +1,12 @@
-# 🏁 Getting Started
-
 - [🏠 Home](./Home)
-- [🚀 Quick Start Guide](./Getting-Started)
-
-# 📖 Core Documentation
-
+- [🚀 Getting Started](./Getting-Started)
 - [🏗️ Architecture](./Architecture)
-- [📦 Deployment Guide](./Deployment)
 - [🌍 Infrastructure as Code](./Infrastructure-as-Code)
-
-# 🔗 External Links
-
-- [💻 GitHub Repository](https://github.com/PunGrumpy/kubernetes-automated-load-balancer)
-- [📝 Issues](https://github.com/PunGrumpy/kubernetes-automated-load-balancer/issues)
+- 📚 Documentation
+  - [System Overview](./System-Overview)
+  - [Operational Guide](./Operational-Guide)
+  - [Maintenance Guide](./Maintenance-Guide)
+  - [Troubleshooting](./Troubleshooting)
+  - [Development Guide](./Development-Guide)
+- [🤝 Contributing](./Contributing)
+- [❓ FAQ](./FAQ)
