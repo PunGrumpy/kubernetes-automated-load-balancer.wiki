@@ -78,6 +78,6 @@ echo "ArgoCD URL: https://${TF_VAR_argocd_domain}"
 
 ## 👣 Next Steps
 
-1. 🔧 Review [Configuration Guide](./Infrastructure-as-Code#configuration)
-2. 📊 Set up [Monitoring](./Deployment#monitoring)
+1. 🔧 Review [Configuration Guide](./Infrastructure-as-Code#%EF%B8%8F-configuration-reference)
+2. 📊 Set up [Monitoring](./Deployment#-monitoring-setup)
 3. 🔒 Configure [Security](./Deployment#security)
