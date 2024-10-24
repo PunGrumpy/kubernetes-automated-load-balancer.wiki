@@ -17,12 +17,12 @@ tofu apply
 ### Prometheus Configuration
 
 > [!NOTE]
-> Prometheus is configured.
+> Prometheus is configured in [Prometheus Value](https://github.com/PunGrumpy/kubernetes-automated-load-balancer/blob/setup/server/modules/helm_releases/values/prometheus.yml)
 
 ### Grafana Setup
 
 > [!NOTE]
-> Grafana is configured.
+> Grafana is configured in [Grafana Value](https://github.com/PunGrumpy/kubernetes-automated-load-balancer/blob/setup/server/modules/helm_releases/values/grafana.yml)
 
 ## 🔄 Updates and Rollbacks
 
