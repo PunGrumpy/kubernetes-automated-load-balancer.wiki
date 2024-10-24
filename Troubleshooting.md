@@ -1,20 +1,20 @@
 # 🔍 Common Issues
 
-## Load Balancer Issues
+## 🔃 Load Balancer Issues
 
 - Check Traefik logs
 - Verify IngressRoute configuration
 - Validate SSL certificates
 - Check DNS records
 
-## Deployment Issues
+## 🚀 Deployment Issues
 
 - ArgoCD sync status
 - Kubernetes events
 - Container logs
 - Resource constraints
 
-## Monitoring Issues
+## 📊 Monitoring Issues
 
 - Prometheus targets
 - Grafana datasources

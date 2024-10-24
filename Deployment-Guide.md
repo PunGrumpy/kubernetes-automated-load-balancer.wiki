@@ -2,26 +2,26 @@
 
 ## 📊 Monitoring Setup
 
-### Prometheus Configuration
+### 📊 Prometheus Setup
 
 > [!NOTE]
 > Prometheus is configured in [Prometheus Value](https://github.com/PunGrumpy/kubernetes-automated-load-balancer/blob/setup/server/modules/helm_releases/values/prometheus.yml)
 
-### Grafana Setup
+### 📈 Grafana Setup
 
 > [!NOTE]
 > Grafana is configured in [Grafana Value](https://github.com/PunGrumpy/kubernetes-automated-load-balancer/blob/setup/server/modules/helm_releases/values/grafana.yml)
 
-## 🔄 Updates and Rollbacks
+## 💫 Updates and Rollbacks
 
-### Update Process
+### 🦿 Update Process
 
 1. Update configuration in Git
 2. ArgoCD detects changes
 3. Automatic deployment
 4. Verify health status
 
-### Rollback Procedure
+### 🔄 Rollback Process
 
 ```bash
 # View history
@@ -33,21 +33,21 @@ kubectl rollout undo -n <namespace> deployment/<deployment-name>
 
 ## 🔍 Validation Steps
 
-### Infrastructure Check
+### 👶 Infrastructure Check
 
 ```bash
 kubectl get nodes
 kubectl get pods -A
 ```
 
-### Service Check
+### 🚀 Service Check
 
 ```bash
 kubectl get svc -A
 kubectl get ingressroute -A
 ```
 
-### Monitoring Check
+### 📊 Monitoring Check
 
 ```bash
 kubectl -n monitoring get pods

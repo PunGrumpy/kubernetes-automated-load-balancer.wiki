@@ -1,6 +1,6 @@
 # 📋 Day-to-Day Operations
 
-## System Access
+## 😮 System Access
 
 ```bash
 # Access Kubernetes cluster
@@ -11,7 +11,7 @@ kubectl cluster-info
 kubectl get nodes
 ```
 
-## Deployment Process
+## 🛠️ Deployment Process
 
 ```bash
 # Check ArgoCD sync status
@@ -23,7 +23,7 @@ kubectl get deployments -A
 kubectl describe deployment <deployment-name>
 ```
 
-## Monitoring & Alerting
+## 📊 Monitoring & Alerting
 
 - Access Grafana dashboards
 - Review Prometheus metrics
@@ -31,21 +31,21 @@ kubectl describe deployment <deployment-name>
 
 # 🔄 Routine Tasks
 
-## Daily Checks
+## ☀️ Daily Checks
 
 - [ ] Review system metrics
 - [ ] Check pod health
 - [ ] Verify backup status
 - [ ] Monitor alert dashboard
 
-## Weekly Tasks
+## 🌙 Weekly Tasks
 
 - [ ] Review performance trends
 - [ ] Check resource utilization
 - [ ] Audit access logs
 - [ ] Update documentation
 
-## Monthly Tasks
+## 🗓️ Monthly Tasks
 
 - [ ] Security patches
 - [ ] Capacity planning

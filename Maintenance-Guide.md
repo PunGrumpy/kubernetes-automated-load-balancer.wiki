@@ -1,6 +1,6 @@
 # 🛠️ System Maintenance
 
-## Backup Procedures
+## 🔙 Backup Procedures
 
 ```bash
 # Backup etcd
@@ -13,7 +13,7 @@ velero backup create <backup-name>
 kubectl get -o yaml <resource-type> > backup.yaml
 ```
 
-## Update Procedures
+## 🔄 Update Procedures
 
 1. Review release notes
 2. Update version tags
@@ -21,7 +21,7 @@ kubectl get -o yaml <resource-type> > backup.yaml
 4. Deploy to production
 5. Verify functionality
 
-## Recovery Procedures
+## ❤️‍🩹 Recovery Procedures
 
 ```bash
 # Restore etcd
@@ -36,14 +36,14 @@ kubectl apply -f backup.yaml
 
 # 🔒 Security Maintenance
 
-## Certificate Management
+## 🔑 Certificate Management
 
 ```bash
 # Check certificate expiry dates
-open "https://cloudflare.com/"
+open "https://dash.cloudflare.com/"
 ```
 
-## Access Control
+## 🤕 Access Control
 
 - Regular RBAC review
 - Service account rotation

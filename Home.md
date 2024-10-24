@@ -42,7 +42,7 @@ Welcome to the Kubernetes Automated Load Balancer project! This comprehensive gu
 
 See our [detailed system overview](./System-Overview#components-overview) for version information.
 
-### Core Components
+### 🪸 Core Components
 
 - 🐋 [Docker](https://www.docker.com/)
 - ☸️ [Kubernetes](https://kubernetes.io/)
@@ -50,13 +50,13 @@ See our [detailed system overview](./System-Overview#components-overview) for ve
 - 🚀 [GitHub Actions](https://github.com/features/actions)
 - 🐙 [ArgoCD](https://argo-cd.readthedocs.io/en/stable/)
 
-### Infrastructure
+### 📦 Infrastructure
 
 - 🏗️ [OpenTofu](https://opentofu.org/)
 - 🔐 [HashiCorp Vault](https://www.vaultproject.io/)
 - 🌐 [Cloudflare](https://www.cloudflare.com/)
 
-### Monitoring & Logging
+### 💻 Monitoring & Logging
 
 - 📊 [Prometheus](https://grafana.com/)
 - 📈 [Grafana](https://prometheus.io/)

@@ -10,14 +10,14 @@ brew install kubectl helm k3d
 k3d cluster create dev-cluster
 ```
 
-### Testing
+## 🧪 Testing
 
 ```bash
 # Load testing
 k6 run scripts/load-tests.js
 ```
 
-### Code Standards
+## 📦 Code Standards
 
 - Kubernetes best practices
 - Infrastructure as Code patterns

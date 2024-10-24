@@ -1,6 +1,6 @@
 # 📖 Technical Documentation
 
-## Components Overview
+## 📚 Components Overview
 
 - **Kubernetes Cluster**
 
@@ -28,7 +28,7 @@
   - Grafana dashboards
   - Alert management
 
-## Security Implementation
+## 🛠️ Security Implementation
 
 - **Access Control**
 
