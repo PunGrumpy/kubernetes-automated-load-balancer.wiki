@@ -1,5 +1,3 @@
-# 👋 Welcome to `kubernetes-automated-load-balancer` wiki
-
 ## ⚡ Quick Links
 
 - [🏠 Home](./Home)
