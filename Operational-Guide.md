@@ -28,7 +28,6 @@ kubectl describe deployment <deployment-name>
 - Access Grafana dashboards
 - Review Prometheus metrics
 - Check alert configurations
-- Analyze Loki logs
 
 # 🔄 Routine Tasks
 

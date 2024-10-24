@@ -26,7 +26,6 @@
 - **Monitoring Stack**
   - Prometheus metrics
   - Grafana dashboards
-  - Loki log aggregation
   - Alert management
 
 ## Security Implementation

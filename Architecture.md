@@ -40,7 +40,6 @@ graph TD
 
 - Prometheus metrics
 - Grafana dashboards
-- Loki log aggregation
 - Alerting system
 
 ### 4. 🏗️ Infrastructure (OpenTofu/Terraform)

@@ -29,14 +29,13 @@ Welcome to the Kubernetes Automated Load Balancer project! This comprehensive gu
 - ⚖️ [Advanced Scaling](./Operational-Guide#deployment-process)
 
   - Horizontal Pod Autoscaling (HPA)
-  - Vertical Pod Autoscaling (VPA)
+  - Vertical Pod Autoscaling (VPA) (optional)
   - Custom metrics scaling
   - Resource quota management
 
 - 📊 [Comprehensive Monitoring](./System-Overview#monitoring-stack)
   - Real-time metrics with Prometheus
   - Visualization with Grafana
-  - Log aggregation with Loki
   - Distributed tracing capabilities
 
 ## 🛠️ Tech Stack
